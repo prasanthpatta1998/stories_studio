@@ -12,7 +12,10 @@ app = FastAPI(title="Telugu Episode Script Studio")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Lock to your deployed frontend domain in production
+    allow_origins=[
+        "http://localhost:5173",
+        "https://storiesstudioai.netlify.app",
+    ],
     allow_methods=["*"],
     allow_headers=["*"],
 )
