@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap");
+
+:root {
+  font-family: "DM Sans", "Noto Sans Telugu", sans-serif;
+  color: #302c27;
+  background: #f7f4ed;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --ink: #302c27;
+  --muted: #82796e;
+  --terracotta: #aa5a39;
+  --line: #e9e3d8;
+  --surface: #fffefa;
+  --serif: "DM Serif Display", Georgia, serif;
+  --sans: "DM Sans", sans-serif;
+  --telugu: "Noto Sans Telugu", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 86% 7%, #f0dfc72e 0, transparent 26rem),
+    #f7f4ed;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #c17a51;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #e8c5a9;
+  color: #302c27;
+}
+
+#root {
+  min-height: 100vh;
+}

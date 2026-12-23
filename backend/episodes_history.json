@@ -1,0 +1,25 @@
+{
+  "90s": [
+    {
+      "episode_number": 1,
+      "telugu_title": "తొలికరి వాన కాగితపు పడవలు",
+      "english_theme_summary": "On a rainy monsoon afternoon in a quiet Telugu village, Chintu and his little sister Chitti fold paper boats, share playful sibling warmth, and race them down the sparkling rainwater lane.",
+      "duration": "30s"
+    },
+    {
+      "episode_number": 2,
+      "telugu_title": "ఐస్ బండి గంట... పాత సామాన్ల పండుగ!",
+      "english_theme_summary": "On a hot village afternoon, Chintu and Chitti hear the chime of the ice-cart bicycle, collect old backyard scrap to trade for chilled popsicles, and enjoy sweet golden-hour happiness.",
+      "duration": "90s"
+    }
+  ],
+  "kids": [
+    {
+      "episode_number": 1,
+      "telugu_title": "భోగి మంటల్లో లెక్కల పుస్తకం! - సంక్రాంతి సందడి",
+      "english_theme_summary": "On a misty Bhogi dawn in an East Godavari village, Bunty hilariously tries to burn his math notebook in the Bhogi fire, prompting Chintu to stop him with sharp Godavari wit while exploring the true meaning of Bhogi traditions from oil baths to Bhogi Pallu.",
+      "duration": "90s"
+    }
+  ],
+  "puranas": []
+}
